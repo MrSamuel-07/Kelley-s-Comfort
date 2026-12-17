@@ -1,0 +1,6 @@
+{
+  "name": "Kelley's Comfort Heating & Cooling",
+  "description": "Kelley's Comfort Heating & Cooling Inc serving Fresno and the Central Valley. Rated 4.9 from 55 Google reviews. Call or text 559-479-6727.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
